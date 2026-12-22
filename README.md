@@ -1,3 +1,3 @@
-!(cat)[./funny-cat.gif]
+![cat](./funny-cat.gif)
 
 just practicing Github Actions
